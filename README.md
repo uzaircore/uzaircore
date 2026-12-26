@@ -64,19 +64,27 @@
 
 ---
 
-### 📊 GitHub Stats & Streak
+### 📈 GitHub Stats
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=uzaircore&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" />
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=uzaircore&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="85%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uzaircore&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="42%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="42%" />
 </p>
 
+---
+
+### 🐍 GitHub Contribution Snake
+
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=uzaircore&bg_color=0d1117&color=38bdf8&line=0284c7&point=ffffff&area=true&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uzaircore/uzaircore/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uzaircore/uzaircore/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/uzaircore/uzaircore/output/github-snake.svg" width="95%" />
+  </picture>
 </p>
 
 ---
