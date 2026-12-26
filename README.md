@@ -1,9 +1,18 @@
-## Hi there 👋
+# Hi, I'm Muhammad Uzair 👋
 
-<!-- Animated Wave Header -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=190&section=header&text=Muhammad%20Uzair&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20DevOps%20%26%20Platform%20Engineer&descAlignY=62&descSize=18&animation=fadeIn" />
-</p>
+Aspiring **DevOps & Platform Engineer** | Linux, Docker, Kubernetes, Terraform & CI/CD
+
+### 🛠️ Tech Stack
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+### 🚀 Featured Projects
+- **[terraform-eks](https://github.com/uzaircore/terraform-eks)** – AWS EKS cluster & VPC provisioned with Terraform.
+- **[practice-on-devboard](https://github.com/uzaircore/practice-on-devboard)** – CI/CD pipeline with GitHub Actions & Docker Hub builds.
 
 <!-- Typing Header Animation -->
 <p align="center">
