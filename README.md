@@ -16,7 +16,7 @@
   <a href="https://www.linkedin.com/in/muhammad-uzair-4698b3428" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="muzair12901290@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
