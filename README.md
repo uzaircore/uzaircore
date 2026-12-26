@@ -1,19 +1,27 @@
 # Hi, I'm Muhammad Uzair 👋
 
-Aspiring **DevOps & Platform Engineer** | Linux, Docker, Kubernetes, Terraform & CI/CD
+<!-- Animated Wave Header -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=190&section=header&text=Muhammad%20Uzair&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20DevOps%20%26%20Platform%20Engineer&descAlignY=62&descSize=18&animation=fadeIn" />
+</p>
 
-### 🛠️ Tech Stack
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+<!-- Typing Header Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Uzair;Linux+%7C+Docker+%7C+Kubernetes+%7C+Terraform;Building+CI%2FCD+%26+Cloud+Infrastructure;Open+to+DevOps+%26+Platform+Engineering+Internships" alt="Typing SVG" />
+</p>
 
-### 🚀 Featured Projects
-- **[terraform-eks](https://github.com/uzaircore/terraform-eks)** – AWS EKS cluster & VPC provisioned with Terraform.
-- **[practice-on-devboard](https://github.com/uzaircore/practice-on-devboard)** – CI/CD pipeline with GitHub Actions & Docker Hub builds.
+<!-- Quick Action & Status Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=uzaircore&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/muhammad-uzair-4698b3428" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
+---
 <!-- Typing Header Animation -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Uzair;Linux+%7C+Docker+%7C+Kubernetes+%7C+Terraform;Building+CI%2FCD+%26+Cloud+Infrastructure;Open+to+DevOps+%26+Platform+Engineering+Internships" alt="Typing SVG" />
