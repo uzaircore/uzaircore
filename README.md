@@ -22,23 +22,6 @@
 </p>
 
 ---
-<!-- Typing Header Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Uzair;Linux+%7C+Docker+%7C+Kubernetes+%7C+Terraform;Building+CI%2FCD+%26+Cloud+Infrastructure;Open+to+DevOps+%26+Platform+Engineering+Internships" alt="Typing SVG" />
-</p>
-
-<!-- Quick Action & Status Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uzaircore&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/muhammad-uzair-4698b3428" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
 
 ### 👨‍💻 About Me
 > *"Automating infrastructure, scaling containers, and turning manual deployments into smooth CI/CD pipelines."*
